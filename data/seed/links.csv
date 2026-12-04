@@ -1,0 +1,197 @@
+from,type,to,why,strength,source_id,interpretation,role
+battle-of-plassey,CAUSED,battle-of-buxar,"Plassey made the Company kingmaker in Bengal, and its quarrel with Nawab Mir Qasim over trade privileges led to war at Buxar.",CONTRIBUTING,wp-buxar,,
+battle-of-buxar,CAUSED,treaty-of-allahabad,"After defeat at Buxar, Shah Alam II had to grant the Company the Diwani of Bengal, Bihar and Orissa.",DIRECT,wp-allahabad,,
+treaty-of-allahabad,CAUSED,bengal-famine-1770,"With the Diwani the Company pressed for high revenue, which worsened the impact of drought on Bengal's peasants.",CONTRIBUTING,wp-famine-1770,true,
+bengal-famine-1770,CAUSED,regulating-act-1773,"The famine and the Company's near-bankruptcy and corruption scandals pushed Parliament to regulate it.",CONTRIBUTING,wp-regulating-act,,
+regulating-act-1773,LED_TO,pitts-india-act-1784,"The Regulating Act's weaknesses led Parliament to tighten control through a Board of Control.",,wp-pitts-act,,
+subsidiary-alliance,CAUSED,annexation-of-awadh,"Awadh had accepted a subsidiary alliance, which let the Company station troops there and later annex it for misgovernment.",CONTRIBUTING,ncert-8-trade-territory,,
+doctrine-of-lapse,CAUSED,revolt-1857,"Annexations such as Jhansi and Satara turned dispossessed rulers like Rani Lakshmibai against the Company.",CONTRIBUTING,ncert-12-rebels-raj,,
+annexation-of-awadh,CAUSED,revolt-1857,"Awadh's annexation angered its taluqdars, peasants and the many sepoys who came from there.",CONTRIBUTING,ncert-12-rebels-raj,,
+greased-cartridges,CAUSED,revolt-1857,"Sepoys at Meerut refused the new cartridges and were punished, which set off the uprising on 10 May 1857.",DIRECT,wp-revolt-1857,,
+battle-of-plassey,LED_TO,subsidiary-alliance,"Plassey began the Company's rise from trader to territorial power, which later governors extended through alliances like Wellesley's.",,ncert-8-trade-territory,,
+revolt-1857,CAUSED,goi-act-1858,"The scale of the revolt convinced Parliament to end Company rule and govern India directly through the Crown.",DIRECT,wp-goi-1858,,
+goi-act-1858,CAUSED,queens-proclamation-1858,"The Proclamation announced the transfer of power that the 1858 Act had made law.",DIRECT,ncert-8-people-rebel,,
+revolt-1857,CAUSED,queens-proclamation-1858,"To prevent another revolt the Proclamation promised to respect princes, end annexations and not interfere in religion.",DIRECT,ncert-8-people-rebel,,
+goi-act-1858,LED_TO,ica-1861,"Under Crown rule Britain began to involve a few nominated Indians in law-making, partly to avoid repeating 1857's disconnect.",,wp-ica-1861,,
+revolt-1857,CAUSED,ica-1861,"The revolt was blamed partly on the lack of Indian voices in government, so the 1861 Act added Indian non-official members.",CONTRIBUTING,wp-ica-1861,true,
+ica-1861,LED_TO,ica-1892,"The 1892 Act enlarged the councils set up in 1861 and added an indirect element of election.",,wp-ica-1892,,
+inc-founded-1885,CAUSED,ica-1892,"Congress's annual demands for larger, elected councils pushed the government to enlarge them in 1892.",CONTRIBUTING,wp-ica-1892,,
+ica-1892,LED_TO,ica-1909,"The 1909 reforms further enlarged the councils created under the 1861 and 1892 Acts and introduced direct election.",,wp-ica-1909,,
+partition-of-bengal-1905,CAUSED,swadeshi-movement,"The partition plan triggered the boycott of British goods declared at Calcutta Town Hall in August 1905.",DIRECT,wp-swadeshi,,
+swadeshi-movement,CAUSED,surat-split-1907,"Disagreement over extending the boycott and Swadeshi methods beyond Bengal split Moderates and Extremists at Surat.",CONTRIBUTING,ncert-8-national-movement,,
+simla-deputation-1906,CAUSED,ica-1909,"Minto's sympathetic response to the Simla Deputation's demand led to separate electorates for Muslims in the 1909 Act.",DIRECT,wp-ica-1909,,
+swadeshi-movement,CAUSED,ica-1909,"Unrest during Swadeshi led the government to offer reforms that would rally the Moderates.",CONTRIBUTING,wp-ica-1909,true,
+swadeshi-movement,CAUSED,partition-annulled-1911,"Sustained Swadeshi agitation made the partition hard to keep, and it was reversed in 1911.",CONTRIBUTING,wp-partition-bengal,,
+ica-1909,CAUSED,lucknow-pact-1916,"Congress accepted the separate electorates created in 1909 as the price of a joint scheme with the League.",CONTRIBUTING,wp-lucknow-pact,,
+world-war-1,CAUSED,home-rule-movement,"Wartime hardship and the idea that Britain was fighting for freedom abroad gave the Home Rule demand wide appeal.",CONTRIBUTING,ncert-8-national-movement,,
+home-rule-movement,CAUSED,august-declaration-1917,"Home Rule agitation and Indian war support pressed Britain to announce a goal of responsible government.",CONTRIBUTING,wp-mont-ford,,
+world-war-1,CAUSED,august-declaration-1917,"Britain needed Indian men and money for the war and made a political promise in return.",CONTRIBUTING,wp-mont-ford,,
+lucknow-pact-1916,CAUSED,august-declaration-1917,"The joint Congress-League demand showed united Indian pressure for self-government.",CONTRIBUTING,wp-lucknow-pact,true,
+august-declaration-1917,CAUSED,goi-act-1919,"The Montagu-Chelmsford report that followed the declaration became the 1919 Act.",DIRECT,wp-goi-1919,,
+ica-1909,LED_TO,goi-act-1919,"The 1919 Act replaced the Morley-Minto councils with larger legislatures and dyarchy in the provinces.",,wp-goi-1919,,
+world-war-1,CAUSED,rowlatt-act-1919,"Wartime emergency powers were about to lapse, and the Rowlatt Committee recommended keeping them in peacetime.",DIRECT,wp-rowlatt,,
+rowlatt-satyagraha,RESPONDED_TO,rowlatt-act-1919,"Gandhi called a nationwide hartal against the Act, his first all-India satyagraha.",,ncert-12-gandhi,,
+rowlatt-satyagraha,CAUSED,jallianwala-bagh-1919,"Protests in Amritsar and the arrest of local leaders led to martial law and the crowd that gathered at Jallianwala Bagh on Baisakhi.",DIRECT,wp-jallianwala,,
+jallianwala-bagh-1919,CAUSED,tagore-returns-knighthood,"Tagore gave up his knighthood in direct protest against the massacre.",DIRECT,wp-jallianwala,,
+jallianwala-bagh-1919,CAUSED,hunter-committee,"The government set up the Hunter Committee to inquire into the Punjab disturbances and the firing.",DIRECT,wp-jallianwala,,
+jallianwala-bagh-1919,CAUSED,non-cooperation-movement,"The massacre and the weak official response turned Gandhi and many moderates against cooperation with the Raj.",CONTRIBUTING,ncert-10-nationalism,,
+hunter-committee,CAUSED,non-cooperation-movement,"The Committee's mild treatment of Dyer added to the anger behind non-cooperation.",CONTRIBUTING,ncert-10-nationalism,,
+rowlatt-act-1919,CAUSED,non-cooperation-movement,"The Rowlatt Act showed that the government would rule by repression despite Indian opposition.",CONTRIBUTING,ncert-10-nationalism,,
+world-war-1,CAUSED,khilafat-movement,"The Ottoman Empire's defeat and the harsh peace terms for the Khalifa angered Indian Muslims.",DIRECT,wp-khilafat,,
+khilafat-movement,CAUSED,non-cooperation-movement,"Gandhi joined Khilafat and Swaraj into one campaign to bring Hindus and Muslims together.",DIRECT,ncert-10-nationalism,,
+chauri-chaura-1922,CAUSED,ncm-withdrawn-1922,"Gandhi called off the movement because the burning of the police station showed it was turning violent.",DIRECT,wp-chauri-chaura,,
+non-cooperation-movement,LED_TO,ncm-withdrawn-1922,"The movement ended with the Bardoli resolution of February 1922.",,ncert-10-nationalism,,
+ncm-withdrawn-1922,CAUSED,swaraj-party-formed-1923,"After the sudden withdrawal, Das and Motilal Nehru wanted to fight the government from inside the councils.",DIRECT,wp-swaraj-party,,
+goi-act-1919,CAUSED,simon-commission,"The 1919 Act promised a statutory commission after ten years; it was appointed two years early, in 1927.",DIRECT,wp-simon,,
+simon-boycott-1928,RESPONDED_TO,simon-commission,"Indians boycotted the Commission because it had no Indian member.",,wp-simon,,
+simon-boycott-1928,CAUSED,lajpat-rai-lathi-charge,"Police lathi-charged the anti-Simon protest at Lahore that Lajpat Rai was leading.",DIRECT,wp-simon,,
+nehru-report-1928,RESPONDED_TO,simon-commission,"Indian leaders drafted their own constitution to answer the claim, made when the all-British Commission was appointed, that Indians could not agree on one.",,wp-nehru-report,,
+nehru-report-1928,CAUSED,lahore-session-1929,"The government ignored the Nehru Report's dominion status demand by the deadline Congress set, so Congress moved to Purna Swaraj at Lahore.",CONTRIBUTING,wp-purna-swaraj,,
+simon-boycott-1928,CAUSED,lahore-session-1929,"The boycott revived mass politics and radicalised younger leaders who pushed for complete independence.",CONTRIBUTING,ncert-10-nationalism,true,
+lahore-session-1929,CAUSED,independence-day-1930,"The Lahore session declared that 26 January 1930 would be celebrated as Independence Day.",DIRECT,wp-purna-swaraj,,
+lahore-session-1929,CAUSED,civil-disobedience-movement,"The Lahore session authorised the Working Committee to launch civil disobedience.",DIRECT,ncert-10-nationalism,,
+dandi-march,PART_OF,civil-disobedience-movement,,,,,
+civil-disobedience-movement,CAUSED,gandhi-irwin-pact,"The scale of the movement pushed Irwin to negotiate with Gandhi.",DIRECT,wp-gandhi-irwin,,
+simon-commission,LED_TO,first-rtc,"The Simon report was the starting point for the Round Table talks in London.",,wp-rtc,,
+civil-disobedience-movement,CAUSED,first-rtc,"With Congress leading mass protest, Britain called a conference to seek a settlement with other Indian groups.",CONTRIBUTING,wp-rtc,true,
+first-rtc,LED_TO,second-rtc,"The first conference agreed to continue talks, but they were pointless without Congress.",,wp-rtc,,
+gandhi-irwin-pact,CAUSED,second-rtc,"Under the pact Congress agreed to attend the Second Round Table Conference.",DIRECT,wp-gandhi-irwin,,
+second-rtc,CAUSED,communal-award-1932,"The conference failed to agree on minority representation, so MacDonald announced his own award.",DIRECT,wp-communal-award,,
+poona-pact-1932,RESPONDED_TO,communal-award-1932,"Gandhi fasted against separate electorates for the Depressed Classes, leading to the Poona Pact compromise.",,wp-poona-pact,,
+second-rtc,LED_TO,third-rtc,"A smaller third conference completed the proposals without Congress.",,wp-rtc,,
+third-rtc,CAUSED,goi-act-1935,"The proposals finalised at the third conference and set out in the 1933 White Paper became the 1935 Act.",DIRECT,wp-goi-1935,,
+simon-commission,CAUSED,goi-act-1935,"The Simon report's recommendation of provincial autonomy was carried into the 1935 Act.",CONTRIBUTING,wp-goi-1935,,
+poona-pact-1932,CAUSED,goi-act-1935,"The reserved seats agreed at Poona were written into the 1935 Act.",CONTRIBUTING,wp-poona-pact,,
+goi-act-1919,LED_TO,goi-act-1935,"The 1935 Act replaced dyarchy with provincial autonomy.",,wp-goi-1935,,
+goi-act-1935,CAUSED,provincial-elections-1937,"The 1937 elections were held under the provincial autonomy created by the 1935 Act.",DIRECT,wp-elections-1937,,
+world-war-2,CAUSED,congress-ministries-resign-1939,"The Viceroy declared India at war without consulting Indian leaders, so the Congress ministries resigned.",DIRECT,ncert-12-partition,,
+provincial-elections-1937,CAUSED,lahore-resolution-1940,"The League's poor showing and Congress's refusal to share power in 1937 convinced League leaders that Muslims needed a separate political future.",CONTRIBUTING,ncert-12-partition,true,
+world-war-2,CAUSED,august-offer-1940,"Britain needed Indian support for the war effort and offered constitutional concessions to win it.",DIRECT,wp-august-offer,,
+world-war-2,CAUSED,cripps-mission-1942,"Japan's advance towards India made Britain seek a political settlement quickly.",DIRECT,wp-cripps,,
+cripps-mission-1942,CAUSED,quit-india-movement,"The failure of the Cripps offer convinced Congress that only an immediate British withdrawal would do.",DIRECT,wp-quit-india,,
+world-war-2,CAUSED,cabinet-mission-1946,"The war left Britain weakened and its new Labour government keen to transfer power.",CONTRIBUTING,wp-cabinet-mission,,
+quit-india-movement,CAUSED,cabinet-mission-1946,"Quit India showed that Britain could no longer rule India without mass coercion.",CONTRIBUTING,ncert-12-partition,true,
+cabinet-mission-1946,CAUSED,direct-action-day-1946,"The League withdrew its acceptance of the Cabinet Mission plan and called for direct action.",DIRECT,wp-direct-action,,
+lahore-resolution-1940,CAUSED,mountbatten-plan-1947,"The League's demand for Pakistan, set out at Lahore, was conceded in the plan for two dominions.",CONTRIBUTING,wp-lahore-resolution,,
+direct-action-day-1946,CAUSED,mountbatten-plan-1947,"Spreading communal violence made partition seem to British and Congress leaders the only way to a quick transfer of power.",CONTRIBUTING,ncert-12-partition,true,
+mountbatten-plan-1947,CAUSED,indian-independence-act-1947,"Parliament passed the Independence Act to put the Mountbatten Plan into effect.",DIRECT,wp-iia-1947,,
+goi-act-1935,LED_TO,indian-independence-act-1947,"The 1947 Act made the two dominions independent and adapted the 1935 Act as their interim constitution.",,wp-iia-1947,,
+indian-independence-act-1947,CAUSED,independence-partition-1947,"The Act fixed 15 August 1947 as the day India and Pakistan became independent.",DIRECT,wp-iia-1947,,
+robert-clive,PARTICIPATED_IN,battle-of-plassey,,,,,leader
+siraj-ud-daulah,PARTICIPATED_IN,battle-of-plassey,,,,,opponent
+mir-jafar,PARTICIPATED_IN,battle-of-plassey,,,,,defector
+shah-alam-ii,PARTICIPATED_IN,battle-of-buxar,,,,,opponent
+shah-alam-ii,PARTICIPATED_IN,treaty-of-allahabad,,,,,signatory
+robert-clive,PARTICIPATED_IN,treaty-of-allahabad,,,,,signatory
+warren-hastings,PARTICIPATED_IN,regulating-act-1773,,,,,first Governor-General under it
+lord-wellesley,PARTICIPATED_IN,subsidiary-alliance,,,,,architect
+lord-dalhousie,PARTICIPATED_IN,doctrine-of-lapse,,,,,architect
+lord-dalhousie,PARTICIPATED_IN,annexation-of-awadh,,,,,official
+mangal-pandey,PARTICIPATED_IN,revolt-1857,,,,,participant
+rani-lakshmibai,PARTICIPATED_IN,revolt-1857,,,,,leader
+bahadur-shah-zafar,PARTICIPATED_IN,revolt-1857,,,,,leader
+lord-canning,PARTICIPATED_IN,revolt-1857,,,,,official
+lord-canning,PARTICIPATED_IN,queens-proclamation-1858,,,,,official
+ao-hume,PARTICIPATED_IN,inc-founded-1885,,,,,organiser
+wc-bonnerjee,PARTICIPATED_IN,inc-founded-1885,,,,,president
+dadabhai-naoroji,PARTICIPATED_IN,inc-founded-1885,,,,,participant
+lord-curzon,PARTICIPATED_IN,partition-of-bengal-1905,,,,,official
+bal-gangadhar-tilak,PARTICIPATED_IN,swadeshi-movement,,,,,leader
+bal-gangadhar-tilak,PARTICIPATED_IN,surat-split-1907,,,,,leader
+gk-gokhale,PARTICIPATED_IN,surat-split-1907,,,,,leader
+aga-khan-iii,PARTICIPATED_IN,simla-deputation-1906,,,,,leader
+lord-minto,PARTICIPATED_IN,simla-deputation-1906,,,,,official
+bal-gangadhar-tilak,PARTICIPATED_IN,lucknow-pact-1916,,,,,leader
+ma-jinnah,PARTICIPATED_IN,lucknow-pact-1916,,,,,leader
+bal-gangadhar-tilak,PARTICIPATED_IN,home-rule-movement,,,,,leader
+annie-besant,PARTICIPATED_IN,home-rule-movement,,,,,leader
+edwin-montagu,PARTICIPATED_IN,august-declaration-1917,,,,,official
+mahatma-gandhi,PARTICIPATED_IN,rowlatt-satyagraha,,,,,leader
+reginald-dyer,PARTICIPATED_IN,jallianwala-bagh-1919,,,,,perpetrator
+rabindranath-tagore,PARTICIPATED_IN,tagore-returns-knighthood,,,,,participant
+mohammad-ali-jauhar,PARTICIPATED_IN,khilafat-movement,,,,,leader
+shaukat-ali,PARTICIPATED_IN,khilafat-movement,,,,,leader
+mahatma-gandhi,PARTICIPATED_IN,khilafat-movement,,,,,supporter
+mahatma-gandhi,PARTICIPATED_IN,non-cooperation-movement,,,,,leader
+mahatma-gandhi,PARTICIPATED_IN,ncm-withdrawn-1922,,,,,leader
+cr-das,PARTICIPATED_IN,swaraj-party-formed-1923,,,,,founder
+motilal-nehru,PARTICIPATED_IN,swaraj-party-formed-1923,,,,,founder
+john-simon,PARTICIPATED_IN,simon-commission,,,,,chairman
+lala-lajpat-rai,PARTICIPATED_IN,simon-boycott-1928,,,,,leader
+lala-lajpat-rai,PARTICIPATED_IN,lajpat-rai-lathi-charge,,,,,victim
+bhagat-singh,PARTICIPATED_IN,simon-boycott-1928,,,,,participant
+motilal-nehru,PARTICIPATED_IN,nehru-report-1928,,,,,chairman
+jawaharlal-nehru,PARTICIPATED_IN,lahore-session-1929,,,,,president
+mahatma-gandhi,PARTICIPATED_IN,civil-disobedience-movement,,,,,leader
+mahatma-gandhi,PARTICIPATED_IN,dandi-march,,,,,leader
+br-ambedkar,PARTICIPATED_IN,first-rtc,,,,,delegate
+mahatma-gandhi,PARTICIPATED_IN,gandhi-irwin-pact,,,,,signatory
+lord-irwin,PARTICIPATED_IN,gandhi-irwin-pact,,,,,signatory
+mahatma-gandhi,PARTICIPATED_IN,second-rtc,,,,,delegate
+br-ambedkar,PARTICIPATED_IN,second-rtc,,,,,delegate
+ramsay-macdonald,PARTICIPATED_IN,communal-award-1932,,,,,official
+mahatma-gandhi,PARTICIPATED_IN,poona-pact-1932,,,,,signatory
+br-ambedkar,PARTICIPATED_IN,poona-pact-1932,,,,,signatory
+br-ambedkar,PARTICIPATED_IN,third-rtc,,,,,delegate
+lord-linlithgow,PARTICIPATED_IN,world-war-2,,,,,official
+lord-linlithgow,PARTICIPATED_IN,august-offer-1940,,,,,official
+ma-jinnah,PARTICIPATED_IN,lahore-resolution-1940,,,,,president
+stafford-cripps,PARTICIPATED_IN,cripps-mission-1942,,,,,leader
+mahatma-gandhi,PARTICIPATED_IN,quit-india-movement,,,,,leader
+clement-attlee,PARTICIPATED_IN,cabinet-mission-1946,,,,,official
+ma-jinnah,PARTICIPATED_IN,direct-action-day-1946,,,,,leader
+lord-mountbatten,PARTICIPATED_IN,mountbatten-plan-1947,,,,,official
+clement-attlee,PARTICIPATED_IN,indian-independence-act-1947,,,,,official
+east-india-company,PARTICIPATED_IN,battle-of-plassey,,,,,belligerent
+east-india-company,PARTICIPATED_IN,battle-of-buxar,,,,,belligerent
+east-india-company,PARTICIPATED_IN,treaty-of-allahabad,,,,,beneficiary
+east-india-company,PARTICIPATED_IN,subsidiary-alliance,,,,,architect
+east-india-company,PARTICIPATED_IN,doctrine-of-lapse,,,,,architect
+east-india-company,PARTICIPATED_IN,annexation-of-awadh,,,,,architect
+east-india-company,PARTICIPATED_IN,revolt-1857,,,,,opponent
+inc,PARTICIPATED_IN,inc-founded-1885,,,,,organiser
+inc,PARTICIPATED_IN,surat-split-1907,,,,,organiser
+inc,PARTICIPATED_IN,lucknow-pact-1916,,,,,signatory
+muslim-league,PARTICIPATED_IN,lucknow-pact-1916,,,,,signatory
+home-rule-league,PARTICIPATED_IN,home-rule-movement,,,,,organiser
+khilafat-committee,PARTICIPATED_IN,khilafat-movement,,,,,organiser
+inc,PARTICIPATED_IN,non-cooperation-movement,,,,,organiser
+inc,PARTICIPATED_IN,simon-boycott-1928,,,,,organiser
+inc,PARTICIPATED_IN,lahore-session-1929,,,,,organiser
+inc,PARTICIPATED_IN,civil-disobedience-movement,,,,,organiser
+inc,PARTICIPATED_IN,provincial-elections-1937,,,,,winner
+muslim-league,PARTICIPATED_IN,provincial-elections-1937,,,,,contestant
+inc,PARTICIPATED_IN,congress-ministries-resign-1939,,,,,organiser
+muslim-league,PARTICIPATED_IN,lahore-resolution-1940,,,,,organiser
+inc,PARTICIPATED_IN,quit-india-movement,,,,,organiser
+muslim-league,PARTICIPATED_IN,direct-action-day-1946,,,,,organiser
+swaraj-party,PARTICIPATED_IN,swaraj-party-formed-1923,,,,,organiser
+lord-canning,ENACTED,ica-1861,,,,,
+lord-minto,ENACTED,ica-1909,,,,,
+john-morley,ENACTED,ica-1909,,,,,
+edwin-montagu,ENACTED,goi-act-1919,,,,,
+lord-chelmsford,ENACTED,goi-act-1919,,,,,
+lord-chelmsford,ENACTED,rowlatt-act-1919,,,,,
+ao-hume,MEMBER_OF,inc,,,,,founder
+wc-bonnerjee,MEMBER_OF,inc,,,,,president
+dadabhai-naoroji,MEMBER_OF,inc,,,,,president
+bal-gangadhar-tilak,MEMBER_OF,inc,,,,,member
+bal-gangadhar-tilak,MEMBER_OF,home-rule-league,,,,,founder
+annie-besant,MEMBER_OF,home-rule-league,,,,,founder
+annie-besant,MEMBER_OF,inc,,,,,president
+gk-gokhale,MEMBER_OF,inc,,,,,president
+aga-khan-iii,MEMBER_OF,muslim-league,,,,,president
+mahatma-gandhi,MEMBER_OF,inc,,,,,leader
+mohammad-ali-jauhar,MEMBER_OF,khilafat-committee,,,,,leader
+shaukat-ali,MEMBER_OF,khilafat-committee,,,,,leader
+cr-das,MEMBER_OF,swaraj-party,,,,,founder
+motilal-nehru,MEMBER_OF,swaraj-party,,,,,founder
+motilal-nehru,MEMBER_OF,inc,,,,,president
+lala-lajpat-rai,MEMBER_OF,inc,,,,,president
+jawaharlal-nehru,MEMBER_OF,inc,,,,,president
+ma-jinnah,MEMBER_OF,muslim-league,,,,,president
+ma-jinnah,MEMBER_OF,inc,,,,,member
+gk-gokhale,INFLUENCED,mahatma-gandhi,"Gandhi called Gokhale his political guru and, on Gokhale's advice, spent a year travelling India before entering politics.",,ncert-12-gandhi,,
+motilal-nehru,INFLUENCED,jawaharlal-nehru,"Jawaharlal followed his father into Congress politics and succeeded him as Congress president in 1929.",,wp-purna-swaraj,,
+mahatma-gandhi,INFLUENCED,jawaharlal-nehru,"Gandhi drew Nehru into mass politics and backed him for the Congress presidency at Lahore.",,ncert-12-gandhi,,
+lala-lajpat-rai,INFLUENCED,bhagat-singh,"Lajpat Rai's death after the lathi charge drove Bhagat Singh's group to take revenge.",,wp-simon,,

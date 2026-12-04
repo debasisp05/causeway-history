@@ -1,0 +1,199 @@
+# Causeway ontology: Modern Indian History, 1757-1947.
+# Written to the Neo4j Ontology Graph Specification 1.1.0
+# (https://neo4j.com/docs/ontology-graph-spec/). This file is the single source
+# of truth for what the graph means: the build, the conformance check, the
+# agent's planning digest and the web legend are all derived from it.
+schema: "https://neo4j.com/docs/ontology-graph-spec/1.1.0/schema.json"
+version: "0.1.0"
+id: causeway
+name: "Causeway: Modern Indian History, 1757-1947"
+description: >-
+  Events, laws, people, organisations and places of Modern Indian History,
+  joined by sourced cause-and-effect links. Every causal link carries a one-line
+  explanation a student can quote and the id of the source that supports it.
+
+nodes:
+  event:
+    label: Event
+    description: >-
+      Something that happened at a point or over a span of time: a battle,
+      revolt, movement, massacre, session, commission or partition. Laws are
+      also Events (they carry the Event label too), so causal links can join
+      any two of them.
+    aliases: [happening, incident, episode, movement]
+    properties:
+      id: { name: id, type: STRING, key: true, description: "Stable kebab-case id, e.g. revolt-1857." }
+      name: { name: name, type: STRING, must_exist: true }
+      kind:
+        name: kind
+        type: STRING
+        must_exist: true
+        one_of: [BATTLE, WAR, REVOLT, MOVEMENT, MASSACRE, SESSION, COMMISSION, CONFERENCE, POLICY, PARTITION, AGREEMENT, LAW, FAMINE, OTHER]
+      start: { name: start, type: DATE, must_exist: true, description: "First day, or the first of the month or year when only that is known." }
+      end: { name: end, type: DATE }
+      summary: { name: summary, type: STRING, must_exist: true, description: "Two sentences in our own words." }
+      wikidata_qid: { name: wikidata_qid, type: STRING, pattern: "^Q[0-9]+$" }
+      syllabus: { name: syllabus, type: "LIST<STRING>", description: "Where it appears, e.g. NCERT-12-H3-ch11, UPSC-GS1." }
+
+  law:
+    labels:
+      identifier: Law
+      implied: [Event]
+    description: >-
+      An Act, treaty, regulation or official reform. Every Law is also an Event
+      (kind LAW), so it takes part in causal chains.
+    aliases: [act, treaty, reform, regulation]
+    properties:
+      id: { name: id, type: STRING, key: true }
+      name: { name: name, type: STRING, must_exist: true }
+      kind: { name: kind, type: STRING, must_exist: true, one_of: [LAW] }
+      year: { name: year, type: INTEGER, must_exist: true }
+      start: { name: start, type: DATE, must_exist: true }
+      summary: { name: summary, type: STRING, must_exist: true }
+      wikidata_qid: { name: wikidata_qid, type: STRING, pattern: "^Q[0-9]+$" }
+      syllabus: { name: syllabus, type: "LIST<STRING>" }
+
+  person:
+    label: Person
+    description: "A historical figure: leader, reformer, official or writer."
+    aliases: [leader, figure, reformer, viceroy]
+    properties:
+      id: { name: id, type: STRING, key: true }
+      name: { name: name, type: STRING, must_exist: true }
+      born: { name: born, type: INTEGER }
+      died: { name: died, type: INTEGER }
+      role: { name: role, type: STRING, description: "One line, e.g. Viceroy of India 1899-1905." }
+      wikidata_qid: { name: wikidata_qid, type: STRING, pattern: "^Q[0-9]+$" }
+
+  organisation:
+    label: Organisation
+    description: A party, association, company or government body.
+    aliases: [party, association, society, company]
+    properties:
+      id: { name: id, type: STRING, key: true }
+      name: { name: name, type: STRING, must_exist: true }
+      founded: { name: founded, type: INTEGER }
+      summary: { name: summary, type: STRING }
+      wikidata_qid: { name: wikidata_qid, type: STRING, pattern: "^Q[0-9]+$" }
+
+  place:
+    label: Place
+    description: A city, region or site where events happened.
+    aliases: [city, site, region]
+    properties:
+      id: { name: id, type: STRING, key: true }
+      name: { name: name, type: STRING, must_exist: true }
+      lat: { name: lat, type: FLOAT }
+      lon: { name: lon, type: FLOAT }
+      wikidata_qid: { name: wikidata_qid, type: STRING, pattern: "^Q[0-9]+$" }
+
+  source:
+    label: Source
+    description: Where a link or fact comes from. Every causal link names one.
+    aliases: [reference, citation, textbook]
+    properties:
+      id: { name: id, type: STRING, key: true }
+      title: { name: title, type: STRING, must_exist: true }
+      url: { name: url, type: STRING, must_exist: true }
+      kind: { name: kind, type: STRING, must_exist: true, one_of: [NCERT, WIKIPEDIA, WIKIDATA, BOOK, PRIMARY] }
+
+relationships:
+  caused:
+    type: CAUSED
+    description: >-
+      The start event was a cause of the end event. Walk it backwards to answer
+      "why did X happen?" and forwards to answer "what did X lead to?".
+    aliases: [led to, resulted in, triggered, provoked, because of]
+    from: { node: event }
+    to: { node: event }
+    properties:
+      why: { name: why, type: STRING, must_exist: true, description: "One sentence a student can quote." }
+      strength: { name: strength, type: STRING, must_exist: true, one_of: [DIRECT, CONTRIBUTING] }
+      source_id: { name: source_id, type: STRING, must_exist: true, description: "Id of a Source node." }
+      interpretation: { name: interpretation, type: BOOLEAN, description: "True when historians debate this link." }
+
+  led-to:
+    type: LED_TO
+    description: >-
+      The end event followed from the start event in a sequence that is not
+      strictly causal, such as one Act replaced or extended by the next.
+    aliases: [was followed by, was replaced by, paved the way for]
+    from: { node: event }
+    to: { node: event }
+    properties:
+      why: { name: why, type: STRING, must_exist: true }
+      source_id: { name: source_id, type: STRING, must_exist: true }
+
+  responded-to:
+    type: RESPONDED_TO
+    description: >-
+      The start event was a reaction to the end event, e.g. a boycott of a
+      commission or a protest against a law. Note the direction: reaction to
+      trigger.
+    aliases: [protested against, reacted to, boycotted, opposed]
+    from: { node: event }
+    to: { node: event }
+    properties:
+      why: { name: why, type: STRING, must_exist: true }
+      source_id: { name: source_id, type: STRING, must_exist: true }
+
+  part-of:
+    type: PART_OF
+    description: The start event was one episode of a larger event (Dandi March within Civil Disobedience).
+    from: { node: event }
+    to: { node: event }
+
+  person-participated-in:
+    type: PARTICIPATED_IN
+    description: A person led, joined or opposed an event; role says which.
+    aliases: [led, took part in, joined]
+    from: { node: person }
+    to: { node: event }
+    properties:
+      role: { name: role, type: STRING, description: "e.g. leader, participant, opponent, official." }
+
+  organisation-participated-in:
+    type: PARTICIPATED_IN
+    description: An organisation organised, joined or opposed an event; role says which.
+    from: { node: organisation }
+    to: { node: event }
+    properties:
+      role: { name: role, type: STRING }
+
+  enacted:
+    type: ENACTED
+    description: A person (usually a Viceroy or Secretary of State) introduced or signed a law.
+    aliases: [passed, introduced, signed]
+    from: { node: person }
+    to: { node: law }
+
+  member-of:
+    type: MEMBER_OF
+    description: A person belonged to or founded an organisation.
+    aliases: [founded, belonged to, led]
+    from: { node: person }
+    to: { node: organisation }
+    properties:
+      role: { name: role, type: STRING, description: "e.g. founder, president, member." }
+
+  influenced:
+    type: INFLUENCED
+    description: One person shaped another's ideas or career (a mentor link).
+    aliases: [mentored, inspired, guided]
+    from: { node: person }
+    to: { node: person }
+    properties:
+      why: { name: why, type: STRING, must_exist: true }
+      source_id: { name: source_id, type: STRING, must_exist: true }
+
+  happened-at:
+    type: HAPPENED_AT
+    description: Where an event took place.
+    from: { node: event }
+    to: { node: place }
+
+  event-cited-in:
+    type: CITED_IN
+    description: A source that covers the event as a whole.
+    from: { node: event }
+    to: { node: source }
