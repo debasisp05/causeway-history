@@ -58,7 +58,8 @@ class Graph:
                 return 100
             nw = set(re.findall(r"[a-z0-9]+", name + " " + r["id"].replace("-", " ")))
             overlap = len(words & nw) / max(len(words), 1)
-            return overlap * 50 + (20 if t in name else 0) + (5 if "Event" in r["labels"] else 0)
+            precision = len(words & nw) / max(len(nw), 1)
+            return overlap * 50 + precision * 30 + (20 if t in name else 0) + (5 if "Event" in r["labels"] else 0)
 
         ranked = sorted(rows, key=score, reverse=True)
         return [r for r in ranked if score(r) > 20][:5]
@@ -73,7 +74,10 @@ class Graph:
 
     # ---- 1. how is A connected to B? -------------------------------------
     def connect(self, a: str, b: str, max_hops: int = 10) -> Path | None:
-        attempts = (
+        both_people = self.q("MATCH (a {id: $a}), (b {id: $b}) RETURN a:Person AND b:Person AS ok", {"a": a, "b": b})
+        attempts = ((
+            ("mentors", f"MATCH (a {{id: $a}}), (b {{id: $b}}) MATCH p = SHORTEST 1 (a)-[:INFLUENCED]-{{1,6}}(b) RETURN {NODE_FIELDS} AS nodes, {HOP_FIELDS} AS hops"),
+        ) if both_people and both_people[0]["ok"] else ()) + (
             ("forward", f"MATCH (a {{id: $a}}), (b {{id: $b}}) MATCH p = SHORTEST 1 (a)-[:{CAUSAL}]->{{1,{max_hops}}}(b) RETURN {NODE_FIELDS} AS nodes, {HOP_FIELDS} AS hops"),
             ("forward", f"MATCH (a {{id: $a}}), (b {{id: $b}}) MATCH p = SHORTEST 1 (b)-[:{CAUSAL}]->{{1,{max_hops}}}(a) RETURN {NODE_FIELDS} AS nodes, {HOP_FIELDS} AS hops"),
             ("causal", f"MATCH (a {{id: $a}}), (b {{id: $b}}) MATCH p = SHORTEST 1 (a)-[:{CAUSAL}]-{{1,{max_hops}}}(b) RETURN {NODE_FIELDS} AS nodes, {HOP_FIELDS} AS hops"),

@@ -195,3 +195,116 @@ gk-gokhale,INFLUENCED,mahatma-gandhi,"Gandhi called Gokhale his political guru a
 motilal-nehru,INFLUENCED,jawaharlal-nehru,"Jawaharlal followed his father into Congress politics and succeeded him as Congress president in 1929.",,wp-purna-swaraj,,
 mahatma-gandhi,INFLUENCED,jawaharlal-nehru,"Gandhi drew Nehru into mass politics and backed him for the Congress presidency at Lahore.",,ncert-12-gandhi,,
 lala-lajpat-rai,INFLUENCED,bhagat-singh,"Lajpat Rai's death after the lathi charge drove Bhagat Singh's group to take revenge.",,wp-simon,,
+treaty-of-allahabad,LED_TO,permanent-settlement-1793,The Diwani made revenue collection the Company's business; after decades of unstable revenue experiments Cornwallis fixed the land revenue permanently.,,ncert-12-countryside,,
+bengal-famine-1770,CAUSED,permanent-settlement-1793,"Falling revenue and ruined cultivation after the famine pushed the Company to seek a fixed, assured income from zamindars.",CONTRIBUTING,ncert-12-countryside,true,
+subsidiary-alliance,CAUSED,anglo-mysore-war-4,"Tipu Sultan refused to accept the Company's terms and sought French help, and Wellesley went to war against him.",CONTRIBUTING,wp-mysore-4,,
+subsidiary-alliance,CAUSED,anglo-maratha-war-3,"The Peshwa's subsidiary treaty of 1802 bound him to the Company, and Maratha resistance to this control led to the wars that ended in 1818.",CONTRIBUTING,wp-maratha-3,,
+pitts-india-act-1784,LED_TO,charter-act-1813,"The Company's charter came up for renewal every twenty years, and Parliament used each renewal to tighten control.",,wp-charter-1813,,
+charter-act-1813,LED_TO,charter-act-1833,"The 1833 renewal went further, ending the Company's trade entirely and centralising government under a Governor-General of India.",,wp-charter-1833,,
+charter-act-1833,LED_TO,charter-act-1853,The 1853 Act was the last renewal and began separating law-making from executive work.,,wp-charter-1853,,
+charter-act-1853,LED_TO,goi-act-1858,"The 1853 Act did not fix a term for Company rule, so Parliament could end it at any time, as it did in 1858.",,wp-goi-1858,,
+charter-act-1813,CAUSED,english-education-act-1835,"The 1813 Act set aside money for education, and the long debate over how to spend it was settled in favour of English in 1835.",DIRECT,wp-english-education,,
+brahmo-samaj-founded-1828,CAUSED,widow-remarriage-act-1856,The reform movement begun by the Brahmo Samaj created the climate in which Vidyasagar's campaign for widow remarriage succeeded.,CONTRIBUTING,ncert-8-people-rebel,true,
+sati-abolition-1829,CAUSED,revolt-1857,"Some Indians saw Company social reforms such as the ban on sati as interference with religion, which fed the fears of 1857.",CONTRIBUTING,ncert-12-rebels-raj,true,
+widow-remarriage-act-1856,CAUSED,revolt-1857,The widow remarriage law added to rumours that the British meant to destroy Hindu customs and convert Indians.,CONTRIBUTING,ncert-8-people-rebel,true,
+english-education-act-1835,CAUSED,inc-founded-1885,English education produced the professional middle class that founded and led the early Congress.,CONTRIBUTING,ncert-8-national-movement,,
+vernacular-press-act-1878,CAUSED,inc-founded-1885,Lytton's curbs on the Indian press angered educated Indians and pushed them to organise politically.,CONTRIBUTING,ncert-8-national-movement,,
+ilbert-bill-1883,CAUSED,inc-founded-1885,The European outcry against the Ilbert Bill showed Indians the racial attitudes of British rule and the value of organised agitation.,CONTRIBUTING,ncert-8-national-movement,,
+great-famine-1876,CAUSED,drain-theory-1901,The great famines of the late nineteenth century drove Naoroji and others to analyse how colonial policy impoverished India.,CONTRIBUTING,wp-naoroji,true,
+drain-theory-1901,CAUSED,swadeshi-movement,The drain theory gave the Swadeshi call to buy Indian goods its economic argument.,CONTRIBUTING,wp-swadeshi,true,
+simla-deputation-1906,LED_TO,muslim-league-founded-1906,Leaders of the Simla Deputation met at Dacca weeks later and founded the All-India Muslim League.,,wp-muslim-league,,
+partition-of-bengal-1905,CAUSED,muslim-league-founded-1906,Muslim leaders of eastern Bengal who welcomed the partition wanted their own political body to defend it.,CONTRIBUTING,wp-muslim-league,,
+swadeshi-movement,CAUSED,calcutta-session-1906,"The Swadeshi agitation pushed Congress at Calcutta to adopt swaraj, swadeshi, boycott and national education.",DIRECT,wp-swadeshi,,
+muslim-league-founded-1906,LED_TO,lucknow-pact-1916,The League's rise made a Congress-League understanding necessary for any united demand.,,wp-lucknow-pact,,
+gandhi-returns-1915,LED_TO,champaran-satyagraha-1917,Gandhi's first campaign in India came when Champaran peasants asked him to see their condition.,,wp-champaran,,
+champaran-satyagraha-1917,LED_TO,kheda-satyagraha-1918,After success in Champaran Gandhi took up the Kheda peasants' demand for revenue remission.,,ncert-12-gandhi,,
+champaran-satyagraha-1917,CAUSED,rowlatt-satyagraha,"Champaran, Kheda and Ahmedabad made Gandhi a mass leader with a tested method, which he used nationally against the Rowlatt Act.",CONTRIBUTING,ncert-12-gandhi,,
+kheda-satyagraha-1918,CAUSED,rowlatt-satyagraha,Kheda brought Gandhi new followers such as Vallabhbhai Patel and confidence in peasant satyagraha.,CONTRIBUTING,ncert-12-gandhi,,
+ahmedabad-mill-strike-1918,CAUSED,rowlatt-satyagraha,The mill strike showed satyagraha could organise urban workers too.,CONTRIBUTING,ncert-12-gandhi,,
+ncm-withdrawn-1922,CAUSED,kakori-train-action-1925,Young nationalists disillusioned by the sudden withdrawal of non-cooperation turned to revolutionary methods.,CONTRIBUTING,wp-kakori,true,
+lajpat-rai-lathi-charge,CAUSED,saunders-killing-1928,Bhagat Singh's group set out to avenge Lajpat Rai's death and killed Saunders by mistake for the officer they blamed.,DIRECT,wp-bhagat-singh,,
+saunders-killing-1928,CAUSED,bhagat-singh-executed-1931,"Bhagat Singh, Sukhdev and Rajguru were convicted for the Saunders killing in the Lahore conspiracy case.",DIRECT,wp-bhagat-singh,,
+assembly-bomb-1929,CAUSED,bhagat-singh-executed-1931,Bhagat Singh's arrest after the Assembly bombing led to his trial for the earlier Saunders killing.,CONTRIBUTING,wp-bhagat-singh,,
+gandhi-irwin-pact,LED_TO,karachi-session-1931,Congress met at Karachi to endorse the pact Gandhi had signed.,,wp-gandhi-irwin,,
+bhagat-singh-executed-1931,CAUSED,karachi-session-1931,"The executions days before the session made the mood at Karachi angry, and Gandhi faced black-flag protests.",CONTRIBUTING,wp-bhagat-singh,,
+provincial-elections-1937,CAUSED,congress-ministries-formed-1937,Congress won majorities in most provinces and formed ministries under the 1935 Act.,DIRECT,wp-elections-1937,,
+congress-ministries-resign-1939,CAUSED,day-of-deliverance-1939,Jinnah called on Muslims to celebrate the end of the Congress ministries.,DIRECT,ncert-12-partition,,
+day-of-deliverance-1939,LED_TO,lahore-resolution-1940,Three months later the League went further and demanded separate Muslim states at Lahore.,,wp-lahore-resolution,,
+individual-satyagraha-1940,RESPONDED_TO,august-offer-1940,Congress rejected the August Offer and launched a limited protest against India's involvement in the war.,,wp-august-offer,,
+world-war-2,CAUSED,ina-bose-1943,Japan's conquests in South-East Asia and its Indian prisoners of war made an Indian army against Britain possible.,DIRECT,wp-ina,,
+world-war-2,CAUSED,bengal-famine-1943,"War with Japan cut rice imports from Burma and disrupted supplies, and wartime policies worsened the shortage.",CONTRIBUTING,wp-bengal-famine-1943,,
+ina-bose-1943,CAUSED,ina-trials-1945,"After Japan's surrender, captured INA officers were put on trial for waging war against the King.",DIRECT,wp-ina-trials,,
+ina-trials-1945,CAUSED,rin-mutiny-1946,Sympathy for the INA spread to the armed forces and fed the naval ratings' revolt.,CONTRIBUTING,wp-rin,,
+rin-mutiny-1946,CAUSED,cabinet-mission-1946,Unrest in the armed forces showed Britain it could no longer rely on them to hold India.,CONTRIBUTING,wp-rin,true,
+world-war-2,LED_TO,simla-conference-1945,"As the war in Europe ended, Wavell tried to form a representative interim government.",,wp-simla-1945,,
+simla-conference-1945,LED_TO,elections-1945-46,"After the conference failed, the government called fresh elections to test each party's support.",,wp-simla-1945,,
+elections-1945-46,CAUSED,mountbatten-plan-1947,The League's sweep of Muslim seats made it hard to deny its claim to speak for Muslims and demand Pakistan.,CONTRIBUTING,ncert-12-partition,true,
+world-war-2,LED_TO,uk-election-1945,The British election was held as the war in Europe ended.,,wp-cabinet-mission,,
+uk-election-1945,CAUSED,cabinet-mission-1946,Attlee's new Labour government sent three cabinet ministers to negotiate the transfer of power.,DIRECT,wp-cabinet-mission,,
+cabinet-mission-1946,CAUSED,constituent-assembly-1946,The Constituent Assembly was elected by the provincial assemblies under the Cabinet Mission plan.,DIRECT,wp-constituent-assembly,,
+cabinet-mission-1946,CAUSED,interim-government-1946,The plan provided for an interim government of Indian leaders.,DIRECT,wp-interim-government,,
+direct-action-day-1946,CAUSED,attlee-statement-1947,Mounting violence and deadlock made the British government set a firm date to leave.,CONTRIBUTING,ncert-12-partition,true,
+attlee-statement-1947,CAUSED,mountbatten-plan-1947,Mountbatten arrived with orders to transfer power quickly and soon proposed partition.,DIRECT,wp-iia-1947,,
+goi-act-1935,CAUSED,provincial-elections-1937,The 1935 Act created the provincial legislatures elected in 1937.,DIRECT,wp-elections-1937,,
+tipu-sultan,PARTICIPATED_IN,anglo-mysore-war-4,,,,,opponent
+lord-wellesley,PARTICIPATED_IN,anglo-mysore-war-4,,,,,official
+east-india-company,PARTICIPATED_IN,anglo-mysore-war-4,,,,,belligerent
+east-india-company,PARTICIPATED_IN,anglo-maratha-war-3,,,,,belligerent
+lord-cornwallis,PARTICIPATED_IN,permanent-settlement-1793,,,,,architect
+east-india-company,PARTICIPATED_IN,permanent-settlement-1793,,,,,architect
+ram-mohan-roy,PARTICIPATED_IN,sati-abolition-1829,,,,,campaigner
+ram-mohan-roy,PARTICIPATED_IN,brahmo-samaj-founded-1828,,,,,founder
+thomas-macaulay,PARTICIPATED_IN,english-education-act-1835,,,,,advocate
+ishwar-chandra-vidyasagar,PARTICIPATED_IN,widow-remarriage-act-1856,,,,,campaigner
+lord-ripon,PARTICIPATED_IN,ilbert-bill-1883,,,,,official
+dadabhai-naoroji,PARTICIPATED_IN,drain-theory-1901,,,,,author
+dadabhai-naoroji,PARTICIPATED_IN,calcutta-session-1906,,,,,president
+aga-khan-iii,PARTICIPATED_IN,muslim-league-founded-1906,,,,,founder
+muslim-league,PARTICIPATED_IN,muslim-league-founded-1906,,,,,organiser
+inc,PARTICIPATED_IN,calcutta-session-1906,,,,,organiser
+mahatma-gandhi,PARTICIPATED_IN,gandhi-returns-1915,,,,,participant
+mahatma-gandhi,PARTICIPATED_IN,champaran-satyagraha-1917,,,,,leader
+rajendra-prasad,PARTICIPATED_IN,champaran-satyagraha-1917,,,,,volunteer
+mahatma-gandhi,PARTICIPATED_IN,kheda-satyagraha-1918,,,,,leader
+vallabhbhai-patel,PARTICIPATED_IN,kheda-satyagraha-1918,,,,,leader
+mahatma-gandhi,PARTICIPATED_IN,ahmedabad-mill-strike-1918,,,,,leader
+ram-prasad-bismil,PARTICIPATED_IN,kakori-train-action-1925,,,,,leader
+hsra,PARTICIPATED_IN,kakori-train-action-1925,,,,,organiser
+bhagat-singh,PARTICIPATED_IN,saunders-killing-1928,,,,,participant
+bhagat-singh,PARTICIPATED_IN,assembly-bomb-1929,,,,,participant
+bk-dutt,PARTICIPATED_IN,assembly-bomb-1929,,,,,participant
+hsra,PARTICIPATED_IN,assembly-bomb-1929,,,,,organiser
+bhagat-singh,PARTICIPATED_IN,bhagat-singh-executed-1931,,,,,victim
+mahatma-gandhi,PARTICIPATED_IN,karachi-session-1931,,,,,leader
+inc,PARTICIPATED_IN,karachi-session-1931,,,,,organiser
+inc,PARTICIPATED_IN,congress-ministries-formed-1937,,,,,organiser
+ma-jinnah,PARTICIPATED_IN,day-of-deliverance-1939,,,,,leader
+muslim-league,PARTICIPATED_IN,day-of-deliverance-1939,,,,,organiser
+vinoba-bhave,PARTICIPATED_IN,individual-satyagraha-1940,,,,,first satyagrahi
+mahatma-gandhi,PARTICIPATED_IN,individual-satyagraha-1940,,,,,leader
+subhas-chandra-bose,PARTICIPATED_IN,ina-bose-1943,,,,,leader
+ina,PARTICIPATED_IN,ina-bose-1943,,,,,organiser
+lord-wavell,PARTICIPATED_IN,simla-conference-1945,,,,,official
+ma-jinnah,PARTICIPATED_IN,simla-conference-1945,,,,,leader
+clement-attlee,PARTICIPATED_IN,uk-election-1945,,,,,winner
+jawaharlal-nehru,PARTICIPATED_IN,interim-government-1946,,,,,leader
+br-ambedkar,PARTICIPATED_IN,constituent-assembly-1946,,,,,member
+rajendra-prasad,PARTICIPATED_IN,constituent-assembly-1946,,,,,president
+clement-attlee,PARTICIPATED_IN,attlee-statement-1947,,,,,official
+lord-wavell,PARTICIPATED_IN,cabinet-mission-1946,,,,,official
+ram-mohan-roy,MEMBER_OF,brahmo-samaj,,,,,founder
+bhagat-singh,MEMBER_OF,hsra,,,,,member
+ram-prasad-bismil,MEMBER_OF,hsra,,,,,member
+bk-dutt,MEMBER_OF,hsra,,,,,member
+subhas-chandra-bose,MEMBER_OF,ina,,,,,commander
+subhas-chandra-bose,MEMBER_OF,inc,,,,,president
+vallabhbhai-patel,MEMBER_OF,inc,,,,,president
+rajendra-prasad,MEMBER_OF,inc,,,,,president
+vinoba-bhave,MEMBER_OF,inc,,,,,member
+lord-william-bentinck,ENACTED,sati-abolition-1829,,,,,
+lord-william-bentinck,ENACTED,english-education-act-1835,,,,,
+lord-lytton,ENACTED,vernacular-press-act-1878,,,,,
+mahatma-gandhi,INFLUENCED,vallabhbhai-patel,Patel left his legal practice to join Gandhi in the Kheda satyagraha and became one of his closest lieutenants.,,ncert-12-gandhi,,
+mahatma-gandhi,INFLUENCED,rajendra-prasad,Prasad joined Gandhi as a volunteer in Champaran and committed himself to the national movement.,,wp-champaran,,
+mahatma-gandhi,INFLUENCED,vinoba-bhave,Bhave lived in Gandhi's ashram and was chosen by him as the first individual satyagrahi.,,wp-august-offer,,
+ram-mohan-roy,INFLUENCED,ishwar-chandra-vidyasagar,Roy's campaign against sati began the Bengal reform tradition that Vidyasagar carried on.,,ncert-8-people-rebel,,

@@ -37,8 +37,8 @@ def cmd_connect(g, a, b, as_json=False):
     if not p:
         print(f"No path in the graph links {na['name']} and {nb['name']}. Causeway only answers from sourced links, so it will not guess.")
         return
-    label = {"forward": "a chain of causes", "causal": "linked events", "mixed": "through people and organisations"}[p.kind]
-    print(f"\n{B}{na['name']} -> {nb['name']}{R}  {D}({len(p.hops)} links, {label}){R}\n")
+    label = {"mentors": "a line of mentors", "forward": "a chain of causes", "causal": "linked events", "mixed": "through people and organisations"}[p.kind]
+    print(f"\n{B}{na['name']} -> {nb['name']}{R}  {D}({len(p.hops)} link{"s" if len(p.hops) != 1 else ""}, {label}){R}\n")
     names = {n["id"]: n for n in p.nodes}
     for i, n in enumerate(p.nodes):
         year = f" {D}({n['start'][:4]}){R}" if n.get("start") else ""
@@ -118,6 +118,9 @@ def cmd_practice(g, x, show_answers):
 
 
 def main(argv=None):
+    import signal
+    if hasattr(signal, "SIGPIPE"):
+        signal.signal(signal.SIGPIPE, signal.SIG_DFL)  # quiet when piped to head
     ap = argparse.ArgumentParser(prog="causeway", description="Trace how Modern Indian History happened, one sourced link at a time.")
     ap.add_argument("--store", default=str(STORE), help="path to the Relate store (default data/history.rl)")
     sub = ap.add_subparsers(dest="cmd", required=True)
