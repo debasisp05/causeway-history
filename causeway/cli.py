@@ -38,7 +38,7 @@ def cmd_connect(g, a, b, as_json=False):
         print(f"No path in the graph links {na['name']} and {nb['name']}. Causeway only answers from sourced links, so it will not guess.")
         return
     label = {"mentors": "a line of mentors", "forward": "a chain of causes", "causal": "linked events", "mixed": "through people and organisations"}[p.kind]
-    print(f"\n{B}{na['name']} -> {nb['name']}{R}  {D}({len(p.hops)} link{"s" if len(p.hops) != 1 else ""}, {label}){R}\n")
+    print(f"\n{B}{na['name']} -> {nb['name']}{R}  {D}({len(p.hops)} link{'s' if len(p.hops) != 1 else ''}, {label}){R}\n")
     names = {n["id"]: n for n in p.nodes}
     for i, n in enumerate(p.nodes):
         year = f" {D}({n['start'][:4]}){R}" if n.get("start") else ""

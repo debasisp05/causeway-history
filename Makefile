@@ -1,6 +1,6 @@
 PY ?= .venv/bin/python
 
-.PHONY: setup build check validate conform export demo
+.PHONY: setup build check validate conform export demo serve sources wikidata
 
 setup:            ## create .venv and install Python + Node tooling
 	python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt
@@ -24,3 +24,12 @@ export:           ## write web/graph.json for the WASM explorer, then smoke-test
 
 demo:
 	$(PY) -m causeway connect "Revolt of 1857" "Government of India Act 1935"
+
+serve:            ## open the web explorer at http://localhost:8000
+	$(PY) -m http.server 8000 -d web
+
+sources:          ## check every source URL resolves (needs internet)
+	$(PY) scripts/check_sources.py
+
+wikidata:         ## link nodes to Wikidata and snapshot their facts (needs internet)
+	$(PY) scripts/enrich_wikidata.py

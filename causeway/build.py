@@ -8,7 +8,7 @@ from pathlib import Path
 
 import relate
 
-from . import SEED, STORE
+from . import ROOT, SEED, STORE
 from .ontology import Ontology, constraint_statements, load
 
 # Which ontology node id each seed file maps to.
@@ -104,6 +104,11 @@ def build(path: Path = STORE, verbose: bool = True) -> dict:
     for (a, t, b), pairs in by_key.items():
         db.execute(f"UNWIND $pairs AS p MATCH (x:{a} {{id: p.a}}), (y:{b} {{id: p.b}}) CREATE (x)-[r:{t}]->(y) SET r += p.props", {"pairs": pairs})
         counts[t] += len(pairs)
+    qids = ROOT / "data" / "wikidata" / "qids.csv"  # written by scripts/enrich_wikidata.py
+    if qids.exists():
+        links = [{"id": r["id"], "qid": r["qid"]} for r in csv.DictReader(open(qids, newline="")) if r.get("qid")]
+        db.execute("UNWIND $rows AS row MATCH (n {id: row.id}) SET n.wikidata_qid = row.qid", {"rows": links})
+        counts["wikidata_qid"] = len(links)
     db.commit()
     db.close()
     if verbose:
