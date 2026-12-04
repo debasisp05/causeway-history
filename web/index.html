@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Causeway</title>
+<meta name="description" content="How is X connected to Y? A cause-and-effect explorer for Modern Indian History, 1757-1947, running on Relate in your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Causeway</h1>
+    <p class="tag">Modern Indian History, 1757-1947, as a graph of sourced causes. Ask how two things are connected and get a chain you can quote.</p>
+    <p class="status" id="status">Loading the Relate graph database in your browser…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="ask card" aria-labelledby="ask-h">
+    <h2 id="ask-h">How is X connected to Y?</h2>
+    <form id="connect-form" autocomplete="off">
+      <label>From <input id="from" list="names" placeholder="e.g. Revolt of 1857" required></label>
+      <label>To <input id="to" list="names" placeholder="e.g. Government of India Act 1935" required></label>
+      <button type="submit">Find the chain</button>
+    </form>
+    <datalist id="names"></datalist>
+    <div class="chips" id="demos" aria-label="Try one">
+      <span>Try:</span>
+      <button data-a="revolt-1857" data-b="goi-act-1935">1857 → Act of 1935</button>
+      <button data-a="rowlatt-act-1919" data-b="ncm-withdrawn-1922">Rowlatt Act → NCM withdrawn</button>
+      <button data-a="world-war-2" data-b="independence-partition-1947">Second World War → 1947</button>
+      <button data-a="gk-gokhale" data-b="jawaharlal-nehru">Gokhale → Nehru</button>
+      <button data-a="charter-act-1813" data-b="inc-founded-1885">Charter Act 1813 → Congress</button>
+    </div>
+  </section>
+
+  <section class="timeline card" aria-labelledby="tl-h">
+    <div class="row">
+      <h2 id="tl-h">Timeline</h2>
+      <p class="hint">Every event in the graph. Click a dot to open it.</p>
+    </div>
+    <div class="tl-scroll"><svg id="timeline" role="img" aria-label="Timeline of events, 1757 to 1947"></svg></div>
+    <ul class="lanes" id="lanes"></ul>
+  </section>
+
+  <div class="cols">
+    <section class="card" id="chain" aria-live="polite">
+      <h2>The chain</h2>
+      <p class="muted">Pick two events, people or organisations above. Causeway answers only from sourced links in the graph, so if no path exists it says so instead of guessing.</p>
+    </section>
+    <section class="card" id="detail" aria-live="polite">
+      <h2>Explore</h2>
+      <p class="muted">Click any event in the chain or on the timeline to see why it happened, what it led to, and to practise UPSC-style questions on it.</p>
+    </section>
+  </div>
+
+  <section class="card legend" aria-labelledby="lg-h">
+    <h2 id="lg-h">What the graph means</h2>
+    <p class="muted">The schema is written to the Neo4j Ontology Graph Specification (<a href="https://github.com/debasisp05/causeway-history/blob/main/ontology/causeway.yaml">ontology/causeway.yaml</a>). The page, the CLI and the agent all read it.</p>
+    <div class="legend-grid" id="legend"></div>
+  </section>
+
+  <details class="card cypher">
+    <summary>Cypher behind this view</summary>
+    <p class="muted">Every answer on this page is a Cypher query run by Relate's WebAssembly build, in your browser, over the graph exported from <code>data/history.rl</code>.</p>
+    <pre id="cypher-log"></pre>
+  </details>
+</main>
+
+<footer class="wrap foot">
+  <p>Built with <a href="https://github.com/relatedb/relate">Relate</a> for the Relate by Neo4j hackathon. Source and data: <a href="https://github.com/debasisp05/causeway-history">github.com/debasisp05/causeway-history</a>. Summaries are our own words; every causal link names its source.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

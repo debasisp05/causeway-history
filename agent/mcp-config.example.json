@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "causeway": {
+      "command": "/ABSOLUTE/PATH/TO/causeway-history/.venv/bin/python",
+      "args": ["-m", "causeway", "mcp"],
+      "cwd": "/ABSOLUTE/PATH/TO/causeway-history"
+    }
+  }
+}

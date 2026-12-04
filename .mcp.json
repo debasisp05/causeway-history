@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "causeway": {
+      "command": ".venv/bin/python",
+      "args": ["-m", "causeway", "mcp"]
+    }
+  }
+}

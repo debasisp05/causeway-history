@@ -23,7 +23,7 @@ def export(path=STORE, out=None):
     o = load()
     legend = {
         "nodes": {n.label: {"description": n.description, "implied": n.implied} for n in o.nodes.values()},
-        "relationships": {r.type: r.description for r in o.rels.values()},
+        "relationships": {t: " ".join(dict.fromkeys(r.description for r in o.rels.values() if r.type == t)) for t in dict.fromkeys(r.type for r in o.rels.values())},
     }
     data = {"ontology": {"id": o.id, "version": o.version, "name": o.name, "legend": legend, "digest": digest(o)},
             "nodes": [{"labels": n["labels"], "props": n["props"]} for n in nodes],
